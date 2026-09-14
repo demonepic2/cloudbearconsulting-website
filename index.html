@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cloud Bear Consulting | Know your Microsoft 365 is secure. Use all of it.</title>
-    <meta name="description" content="Small businesses trust that Microsoft 365 is secure from the start. It's not. Cloud Bear Consulting configures the protection you're already paying for — so your environment is as safe as you assumed it was.">
+    <title>Cloud Bear Consulting | Get More From Microsoft 365 — Without the Guesswork</title>
+    <meta name="description" content="Microsoft 365 is easy to buy and harder to manage well. Cloud Bear Consulting helps small businesses and non-profits find the gaps in accounts, devices, files, backups, and licensing — starting with a free Microsoft 365 Health Check.">
     <link rel="canonical" href="https://www.cloudbearconsulting.com/">
     <link rel="icon" href="/favicon.png" type="image/png">
-    <meta property="og:title" content="Cloud Bear Consulting | Know your Microsoft 365 is secure. Use all of it.">
-    <meta property="og:description" content="Small businesses trust that Microsoft 365 is secure from the start. It's not. We configure the protection you're already paying for — so your environment is as safe as you assumed it was.">
+    <meta property="og:title" content="Cloud Bear Consulting | Get More From Microsoft 365 — Without the Guesswork">
+    <meta property="og:description" content="Microsoft 365 is easy to buy and harder to manage well. Cloud Bear Consulting helps small businesses and non-profits find the gaps in accounts, devices, files, backups, and licensing — starting with a free Microsoft 365 Health Check.">
     <meta property="og:url" content="https://www.cloudbearconsulting.com/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Cloud Bear Consulting">
@@ -20,15 +20,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="shared.css">
-    <!-- MailerLite Universal -->
-    <script>
-        (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
-        .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
-        n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
-        (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
-        ml('account', '2119062');
-    </script>
-    <!-- End MailerLite Universal -->
+    <!-- MailerLite loader removed 2026-09-14: the "7 Security Features" checklist form (account 2119062,
+         form mHXpol) is no longer promoted on the homepage. Restore the loader + a .ml-embedded div to bring it back. -->
     <style>
         /* ==================== */
         /* HERO (ORIGINAL)      */
@@ -894,6 +887,138 @@
         }
 
         /* ==================== */
+        /* HEALTH CHECK JOURNEY */
+        /* ==================== */
+        .hero-lead {
+            margin-top: -24px;
+        }
+
+        .problem-list {
+            list-style: none;
+            padding: 0;
+            margin: 0 auto;
+            max-width: 620px;
+            text-align: left;
+            display: grid;
+            gap: 14px;
+        }
+
+        .problem-list li {
+            position: relative;
+            padding-left: 26px;
+            font-size: 18px;
+            line-height: 1.6;
+            color: rgba(255, 255, 255, 0.92);
+        }
+
+        .problem-list li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 12px;
+            width: 12px;
+            height: 3px;
+            background: var(--primary);
+            border-radius: 2px;
+        }
+
+        .areas-list {
+            list-style: none;
+            padding: 0;
+            margin: 8px 0 28px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .areas-list li {
+            padding: 9px 16px;
+            background: var(--white);
+            border: 1px solid rgba(0, 0, 0, 0.06);
+            border-left: 3px solid var(--primary);
+            border-radius: 4px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            font-size: 15px;
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+
+        .value-prop .section-cta {
+            margin-top: 32px;
+        }
+
+        .cta-note {
+            margin-top: 16px;
+            font-size: 15px;
+            color: var(--text-light);
+        }
+
+        .value-prop .cta-note {
+            font-size: 15px;
+            line-height: 1.5;
+        }
+
+        .outcome-card h3 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--white);
+            margin-bottom: 10px;
+        }
+
+        .explainer-inner h2 {
+            font-size: clamp(36px, 5vw, 48px);
+            color: var(--text-primary);
+            margin-bottom: 16px;
+        }
+
+        .looks-like-list {
+            list-style: none;
+            padding: 0;
+            margin: 36px auto 0;
+            max-width: 720px;
+            text-align: left;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px 32px;
+        }
+
+        .looks-like-list li {
+            display: flex;
+            gap: 12px;
+            align-items: flex-start;
+            font-size: 17px;
+            line-height: 1.55;
+            color: var(--text-secondary);
+        }
+
+        .looks-like-list svg {
+            flex: 0 0 20px;
+            width: 20px;
+            height: 20px;
+            margin-top: 4px;
+            stroke: var(--accent);
+        }
+
+        .final-secondary {
+            margin-top: 28px;
+            font-size: 16px;
+            opacity: 0.85;
+        }
+
+        .final-secondary a {
+            color: var(--white);
+            font-weight: 600;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
+        .final-secondary a:hover {
+            color: var(--primary);
+        }
+
+        /* ==================== */
         /* RESPONSIVE           */
         /* ==================== */
         @media (max-width: 1024px) {
@@ -905,6 +1030,10 @@
             .hero-content {
                 max-width: 100%;
                 padding: 48px 40px;
+            }
+
+            .looks-like-list {
+                grid-template-columns: 1fr;
             }
 
             .steps-grid,
@@ -1025,18 +1154,34 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "How much does this cost?",
+          "name": "Is the Microsoft 365 Health Check really free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the size of your environment and what you need. That's why we start with a free call — we'll learn about your setup and give you a clear price. No surprises. No hidden fees. Most clients find the cost is less than what they're already wasting on unused licences."
+            "text": "Yes. The Health Check is free and there's no obligation to hire us afterward. It's designed to help you understand which areas of your Microsoft 365 environment deserve attention."
           }
         },
         {
           "@type": "Question",
-          "name": "How long does a security assessment take?",
+          "name": "Do you need access to our Microsoft 365 environment?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Most assessments take 1–2 weeks. You'll have a prioritised findings report with a remediation plan you can act on immediately."
+            "text": "No. The initial Health Check does not require your password, administrator account, or access to your Microsoft 365 tenant."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens after the Health Check?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You'll see which of the six areas deserve attention first. What you do next is up to you: fix things yourself, or book a free 30-minute call to talk through the results and what help might look like."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does consulting cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the size of your environment and what you need. If you decide you'd like help, we'll learn about your setup on a free call and give you a clear price before any work starts. No surprises."
           }
         },
         {
@@ -1044,15 +1189,7 @@
           "name": "Will this disrupt my team's work?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. We do most of the work in the background using admin-level access. Your team keeps working while we review and harden the environment."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "We've never had a security incident. Do we really need this?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "That's the most common thing we hear — right before we find orphaned accounts, MFA not enforced, and sensitive data shared with people who shouldn't have it. The risk is invisible until it isn't. An assessment tells you where you actually stand."
+            "text": "The Health Check doesn't touch your environment at all. If you later engage us, most review and configuration work happens in the background so your team can keep working."
           }
         },
         {
@@ -1060,7 +1197,15 @@
           "name": "Do we need to buy new software?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. We configure what you already pay for. Most small businesses are sitting on security tools — MFA, Conditional Access, Defender — that are included in their subscription but haven't been configured. That's where we start."
+            "text": "Often not. Many of the capabilities small organizations need are already included in their Microsoft 365 subscription but haven't been set up. We start with what you already pay for and tell you plainly if something extra would genuinely help."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "We've never had a problem with Microsoft 365. Is this still worth doing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Probably, yes. Most of the areas the Health Check covers only become visible when something goes wrong, such as a former employee who still has access or a file that can't be recovered. Checking takes about 10 minutes and there's no obligation."
           }
         }
       ]
@@ -1088,13 +1233,13 @@
     <section class="hero">
         <div class="container">
             <div class="hero-content">
-                <h1>Microsoft 365 Isn't Secure Out of the Box</h1>
-                <p class="hero-subtitle">Most small businesses trust that it is. We configure the protection you're already paying for — so your environment is as safe as you assumed it was.</p>
-                <p class="hero-offer">M365 security assessments and hardening for small businesses.</p>
+                <h1>Get More From Microsoft 365 — Without the Guesswork</h1>
+                <p class="hero-subtitle">Microsoft 365 is easy to buy. It's harder to know whether your accounts, devices, files, backups, and licenses are actually being managed properly.</p>
+                <p class="hero-subtitle hero-lead">Our free Microsoft 365 Health Check helps you find the gaps and see what to fix first.</p>
                 <div class="hero-cta">
-                    <a href="https://outlook.office.com/book/FreeConsultations@cloudbearconsulting.com/?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer" class="btn btn-primary">BOOK YOUR FREE CALL</a>
+                    <a href="m365-health-check.html" class="btn btn-primary">TAKE THE FREE M365 HEALTH CHECK</a>
                 </div>
-                <p class="hero-support">Free 30-minute call. No commitment. Just answers.</p>
+                <p class="hero-support">About 10 minutes. No admin access required. No technical knowledge needed.</p>
             </div>
         </div>
         <div class="hero-visual"></div>
@@ -1102,24 +1247,42 @@
 
     <!-- Stakes Section (Problem/Failure — the hook) -->
     <section class="problem">
-        <div class="problem-watermark">X</div>
         <div class="container">
             <div class="problem-content">
-                <h2>You Assumed Microsoft Made It Safe. They Didn't.</h2>
-                <p class="problem-text">Right now, your Microsoft 365 environment likely has security features that are paid for but never turned on. Former employees may still have active accounts. MFA isn't enforced. Sensitive files are accessible to people who shouldn't have them. And you have no way to know — because nobody told you to check.</p>
-                <p class="problem-closing">Every one of these risks has a fix included in what you already pay for.</p>
+                <h2>Microsoft 365 Can Look Fine Even When Important Things Are Being Missed</h2>
+                <p class="problem-text">Email works. Teams opens. Files are syncing. But that doesn't tell you whether Microsoft 365 is being managed properly behind the scenes.</p>
+                <ul class="problem-list">
+                    <li>Former employees may still have access they no longer need</li>
+                    <li>Important company files may be stored or shared in the wrong places</li>
+                    <li>Accounts and administrator access may not be properly protected</li>
+                    <li>Company laptops and mobile devices may not be centrally managed</li>
+                    <li>Nobody may know exactly how important data would be recovered</li>
+                    <li>Licenses may be costing money without delivering the value they should</li>
+                </ul>
+                <p class="problem-closing">None of this means something is wrong today. It means these areas are worth checking.</p>
             </div>
         </div>
     </section>
 
     <!-- Value Proposition (Swing back to positive) -->
-    <section class="value-prop">
+    <section class="value-prop" id="health-check">
         <div class="container">
             <div class="value-prop-inner">
-                <h2>You're Not Missing a Tool. You're Missing the Configuration.</h2>
-                <p class="value-lead">The security features are already in your subscription. They just haven't been turned on.</p>
-                <p>We configure the protection you're already paying for — starting with the blind spots that create the most risk. Once your environment is secure, we optimize your licensing so you stop paying for what you don't need and start using what you do.</p>
-                <a href="m365-health-check.html" class="inline-link">Take the Free M365 Health Check →</a>
+                <h2>Find Out What Needs Attention First</h2>
+                <p class="value-lead">The free Microsoft 365 Health Check reviews six areas every small organization should have under control:</p>
+                <ul class="areas-list">
+                    <li>Account &amp; Admin Security</li>
+                    <li>Onboarding &amp; Offboarding</li>
+                    <li>Backup &amp; Recovery</li>
+                    <li>Devices</li>
+                    <li>Files &amp; Sharing</li>
+                    <li>Licensing &amp; Administration</li>
+                </ul>
+                <p>You don't need to be an IT expert. Answer a few plain-English questions and you'll get a clearer picture of where your Microsoft 365 environment needs attention.</p>
+                <div class="section-cta">
+                    <a href="m365-health-check.html" class="btn btn-primary">TAKE THE FREE M365 HEALTH CHECK</a>
+                </div>
+                <p class="cta-note">About 10 minutes. No tenant or administrator access required.</p>
             </div>
         </div>
     </section>
@@ -1129,9 +1292,9 @@
         <div class="container">
             <div class="credibility-inner">
                 <div class="credibility-content">
-                    <h2>We've Seen What Happens When This Gets Ignored.</h2>
-                    <p>We know you're busy running a business. Security isn't your job, and nobody expects you to be a Microsoft 365 expert. You trusted the tools to work. That's reasonable.</p>
-                    <p>But after 20 years in IT and hundreds of environments reviewed, we can tell you: the gaps are almost always there. We speak plain English, we start with what matters most, and we don't move on until it's right.</p>
+                    <h2>20+ Years of IT Experience. Without the IT Jargon.</h2>
+                    <p>Cloud Bear Consulting helps small businesses and non-profits make Microsoft 365 easier to manage, safer to use, and better aligned with the way their people actually work.</p>
+                    <p>You don't need to understand Microsoft licensing, Entra ID, Intune, SharePoint, or security policies. That's our job.</p>
                     <div class="trust-badge">
                         <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <rect x="1" y="1" width="22" height="22" fill="#F25022"/>
@@ -1186,7 +1349,7 @@
     <section class="how-it-works">
         <div class="container">
             <div class="section-header">
-                <h2>Here's How It Works</h2>
+                <h2>A Simple Place to Start</h2>
             </div>
             <div class="timeline">
                 <div class="timeline-line">
@@ -1196,75 +1359,41 @@
                     <div class="step-card">
                         <div class="step-number">1</div>
                         <div class="step-content">
-                            <h3>Book a Free Call</h3>
-                            <p>Tell us what's worrying you — or what you're not sure about. No sales pitch. Just a real conversation about where your environment stands.</p>
+                            <h3>Take the Health Check</h3>
+                            <p>Answer a few plain-English questions about how your organization uses Microsoft 365.</p>
                         </div>
                     </div>
                     <div class="step-card">
                         <div class="step-number">2</div>
                         <div class="step-content">
-                            <h3>We Find and Fix What's Exposed</h3>
-                            <p>We assess your security posture, identify what's at risk, and close the gaps — starting with the quick wins that reduce the most risk fastest.</p>
+                            <h3>See What Needs Attention</h3>
+                            <p>Identify the areas that deserve attention instead of trying to fix everything at once.</p>
                         </div>
                     </div>
                     <div class="step-card">
                         <div class="step-number">3</div>
                         <div class="step-content">
-                            <h3>Stay Secure Going Forward</h3>
-                            <p>Your environment is hardened. Your team is set up right. And if you want someone watching your back month to month, we do that too.</p>
+                            <h3>Decide What to Do Next</h3>
+                            <p>Fix what you can yourself, or book a free conversation with Cloud Bear if you'd like help. There's no obligation either way.</p>
                         </div>
                     </div>
                 </div>
             </div>
             <div class="section-cta" style="margin-top: 64px;">
-                <a href="https://outlook.office.com/book/FreeConsultations@cloudbearconsulting.com/?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer" class="btn btn-primary">BOOK YOUR FREE CALL</a>
+                <a href="m365-health-check.html" class="btn btn-primary">TAKE THE FREE M365 HEALTH CHECK</a>
             </div>
         </div>
     </section>
 
     <!-- Explanatory Paragraph (narrative bridge for careful buyers) -->
-    <section class="explainer">
-        <div class="container">
-            <div class="explainer-inner">
-                <p>You started using Microsoft 365 because it's what businesses use. Nobody told you the security features don't configure themselves. By the time most companies find out, the gaps have been open for months — sometimes years. We work with small businesses that don't have a dedicated IT or security person on staff. We assess the environment, turn on the protection that's already included in the subscription, and close the gaps that put your people and your data at risk. When we're done, your Microsoft 365 works the way you thought it did from the start.</p>
-            </div>
-        </div>
-    </section>
 
     <!-- Lead Generator (Transitional CTA) -->
-    <section class="checklist-cta" id="free-checklist">
-        <div class="container">
-            <div class="checklist-cta-inner">
-                <h2>Not Ready to Talk? Start Here.</h2>
-                <p class="checklist-offer"><strong>7 Microsoft 365 Security Features You're Paying For But Haven't Turned On.</strong></p>
-                <p>Quick read. No fluff. Each one includes a 30-second check so you can see what's exposed right now.</p>
-                <div class="ml-embedded" data-form="mHXpol"></div>
-            </div>
-        </div>
-    </section>
 
     <!-- Success (What life looks like after) -->
     <section class="what-you-get">
         <div class="container">
-            <h2>After Working With Us</h2>
+            <h2>Get More Done. Stay Protected. Stop Wasting What You Already Pay For.</h2>
             <div class="outcomes-grid">
-                <div class="outcome-card">
-                    <div class="outcome-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-                        </svg>
-                    </div>
-                    <p>Former employees are fully removed — accounts, licences, permissions, all of it.</p>
-                </div>
-                <div class="outcome-card">
-                    <div class="outcome-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
-                            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
-                        </svg>
-                    </div>
-                    <p>Every login is verified. No password alone gets anyone in.</p>
-                </div>
                 <div class="outcome-card">
                     <div class="outcome-icon">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -1274,11 +1403,49 @@
                             <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
                         </svg>
                     </div>
-                    <p>New employees start with the right security posture from day one.</p>
+                    <h3>Work Smarter</h3>
+                    <p>Make files, collaboration, and everyday Microsoft 365 tasks easier for your team.</p>
+                </div>
+                <div class="outcome-card">
+                    <div class="outcome-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path>
+                            <line x1="7" y1="7" x2="7.01" y2="7"></line>
+                        </svg>
+                    </div>
+                    <h3>Reduce Waste</h3>
+                    <p>Use the Microsoft 365 capabilities you're already paying for more effectively and identify licensing that deserves review.</p>
+                </div>
+                <div class="outcome-card">
+                    <div class="outcome-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        </svg>
+                    </div>
+                    <h3>Reduce Risk</h3>
+                    <p>Improve how accounts, devices, company data, and employee access are managed.</p>
                 </div>
             </div>
             <div class="section-cta">
-                <a href="https://outlook.office.com/book/FreeConsultations@cloudbearconsulting.com/?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer" class="btn btn-primary">BOOK YOUR FREE CALL</a>
+                <a href="m365-health-check.html" class="btn btn-primary">TAKE THE FREE M365 HEALTH CHECK</a>
+            </div>
+        </div>
+    </section>
+    <!-- What better-managed Microsoft 365 looks like -->
+    <section class="explainer">
+        <div class="container">
+            <div class="explainer-inner">
+                <h2>What Better-Managed Microsoft 365 Looks Like</h2>
+                <p>Not perfection. Just the basics under control, and someone to call when they aren't.</p>
+                <ul class="looks-like-list">
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg>Employees know where company files belong</li>
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg>Access is removed properly when someone leaves</li>
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg>Important accounts receive appropriate protection</li>
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg>Company devices can be managed consistently</li>
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg>Recovery responsibilities and processes are understood</li>
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg>Microsoft 365 licensing is reviewed instead of simply renewed</li>
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg>Your team has someone to turn to when Microsoft 365 gets complicated</li>
+                </ul>
             </div>
         </div>
     </section>
@@ -1292,7 +1459,7 @@
             <div class="faq-grid">
                 <div class="faq-item">
                     <button class="faq-question">
-                        How much does this cost?
+                        Is the Microsoft 365 Health Check really free?
                         <span class="faq-icon">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <polyline points="6 9 12 15 18 9"></polyline>
@@ -1301,13 +1468,13 @@
                     </button>
                     <div class="faq-answer">
                         <div class="faq-answer-inner">
-                            It depends on the size of your environment and what you need. That's why we start with a free call — we'll learn about your setup and give you a clear price. No surprises. No hidden fees. Most clients find the cost is less than what they're already wasting on unused licences.
+                            Yes. The Health Check is free and there's no obligation to hire us afterward. It's designed to help you understand which areas of your Microsoft 365 environment deserve attention.
                         </div>
                     </div>
                 </div>
                 <div class="faq-item">
                     <button class="faq-question">
-                        How long does a security assessment take?
+                        Do you need access to our Microsoft 365 environment?
                         <span class="faq-icon">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <polyline points="6 9 12 15 18 9"></polyline>
@@ -1316,7 +1483,37 @@
                     </button>
                     <div class="faq-answer">
                         <div class="faq-answer-inner">
-                            Most assessments take 1–2 weeks. You'll have a prioritised findings report with a remediation plan you can act on immediately.
+                            No. The initial Health Check does not require your password, administrator account, or access to your Microsoft 365 tenant.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        What happens after the Health Check?
+                        <span class="faq-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            You'll see which of the six areas deserve attention first. What you do next is up to you: fix things yourself, or book a free 30-minute call to talk through the results and what help might look like.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        How much does consulting cost?
+                        <span class="faq-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            It depends on the size of your environment and what you need. If you decide you'd like help, we'll learn about your setup on a free call and give you a clear price before any work starts. No surprises.
                         </div>
                     </div>
                 </div>
@@ -1331,22 +1528,7 @@
                     </button>
                     <div class="faq-answer">
                         <div class="faq-answer-inner">
-                            No. We do most of the work in the background using admin-level access. Your team keeps working while we review and harden the environment.
-                        </div>
-                    </div>
-                </div>
-                <div class="faq-item">
-                    <button class="faq-question">
-                        We've never had a security incident. Do we really need this?
-                        <span class="faq-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <polyline points="6 9 12 15 18 9"></polyline>
-                            </svg>
-                        </span>
-                    </button>
-                    <div class="faq-answer">
-                        <div class="faq-answer-inner">
-                            That's the most common thing we hear — right before we find orphaned accounts, MFA not enforced, and sensitive data shared with people who shouldn't have it. The risk is invisible until it isn't. An assessment tells you where you actually stand.
+                            The Health Check doesn't touch your environment at all. If you later engage us, most review and configuration work happens in the background so your team can keep working.
                         </div>
                     </div>
                 </div>
@@ -1361,7 +1543,22 @@
                     </button>
                     <div class="faq-answer">
                         <div class="faq-answer-inner">
-                            No. We configure what you already pay for. Most small businesses are sitting on security tools — MFA, Conditional Access, Defender — that are included in their subscription but haven't been configured. That's where we start.
+                            Often not. Many of the capabilities small organizations need are already included in their Microsoft 365 subscription but haven't been set up. We start with what you already pay for and tell you plainly if something extra would genuinely help.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        We've never had a problem with Microsoft 365. Is this still worth doing?
+                        <span class="faq-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Probably, yes. Most of the areas the Health Check covers only become visible when something goes wrong, such as a former employee who still has access or a file that can't be recovered. Checking takes about 10 minutes and there's no obligation.
                         </div>
                     </div>
                 </div>
@@ -1372,10 +1569,11 @@
     <!-- Final CTA -->
     <section class="final-cta" id="book-call">
         <div class="container">
-            <h2>Find Out What You Don't Know</h2>
-            <p>Book a free 30-minute call. We'll talk about your environment and tell you what to check first. Even if you never hire us, you'll leave knowing where the gaps are.</p>
-            <a href="https://outlook.office.com/book/FreeConsultations@cloudbearconsulting.com/?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer" class="btn btn-primary">BOOK YOUR FREE CALL</a>
-            <p class="final-support">Free consultation. No obligation. Real answers.</p>
+            <h2>Not Sure Where to Start With Microsoft 365?</h2>
+            <p>Start by finding out what needs attention.</p>
+            <a href="m365-health-check.html" class="btn btn-primary">TAKE THE FREE M365 HEALTH CHECK</a>
+            <p class="final-support">About 10 minutes. Plain English. No admin access required.</p>
+            <p class="final-secondary">Already know you need help? <a href="https://outlook.office.com/book/FreeConsultations@cloudbearconsulting.com/?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer">Book a free 30-minute call.</a></p>
         </div>
     </section>
 
