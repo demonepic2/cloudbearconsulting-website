@@ -1239,6 +1239,22 @@
             color: var(--white);
         }
 
+        /* A check mark in place of a number: keep it beside its label on every width. */
+        .figures li.figure-row-check {
+            align-items: center;
+            flex-wrap: nowrap;
+        }
+
+        .figure-check {
+            display: inline-flex;
+            flex: 0 0 auto;
+        }
+
+        .figure-row-check .figure-label {
+            flex: 1;
+            min-width: 0;
+        }
+
         .home-fit {
             padding: 100px 0;
             background: var(--accent);
@@ -1657,7 +1673,7 @@
                     <div class="credibility-card">
                         <ul class="figures" role="list">
                             <li><span class="figure-value">20+</span> <span class="figure-label">years in IT</span></li>
-                            <li><span class="figure-value">3</span> <span class="figure-label">Microsoft certifications</span></li>
+                            <li class="figure-row-check"><span class="figure-value figure-check" aria-hidden="true"><svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"></path></svg></span> <span class="figure-label">Microsoft certified in Security and AI</span></li>
                             <li><span class="figure-label">Based in</span> <span class="figure-value">Canmore</span></li>
                         </ul>
                     </div>
