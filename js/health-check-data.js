@@ -261,7 +261,7 @@
                 heading: 'Get a copy of your results',
                 bearNotes: 'Also send me Bear Notes: one Microsoft 365 fix a week, Friday mornings. Unsubscribe any time.',
                 button: 'Email my results',
-                notice: 'I’ll use these details to send your results and may follow up once, personally, about them.',
+                notice: 'I’ll use these details to send your results and a few short follow-up emails about them over the next two weeks. Unsubscribe any time.',
                 success: 'Sent. It should arrive in a few minutes; check your junk folder if it doesn’t.',
                 error: 'That didn’t go through. Your results are still here. Try again, or email enquiries@cloudbearconsulting.com and I’ll send them myself.'
             }
