@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Health Check scoring tests</title>
+    <style>
+        body { font-family: system-ui, sans-serif; max-width: 960px; margin: 32px auto; padding: 0 16px; color: #1A1A1A; }
+        h1 { font-size: 24px; }
+        table { border-collapse: collapse; width: 100%; margin: 16px 0 32px; }
+        th, td { border: 1px solid #ccc; padding: 8px 10px; text-align: left; vertical-align: top; font-size: 14px; }
+        th { background: #F8F9FA; }
+        .pass { color: #1E6B3A; font-weight: 700; }
+        .fail { color: #9B1C1C; font-weight: 700; }
+        #summary { font-size: 18px; font-weight: 700; }
+    </style>
+</head>
+<body>
+    <h1>Health Check scoring tests</h1>
+    <p>Runs the five test cases from PRD section 6, plus checks on the results link and the emailed fields, against <code>js/health-check.js</code>.</p>
+    <p id="summary" role="status">Running…</p>
+    <table>
+        <thead>
+            <tr><th>Test</th><th>Expected</th><th>Got</th><th>Result</th></tr>
+        </thead>
+        <tbody id="rows"></tbody>
+    </table>
+
+    <script src="../js/health-check-data.js"></script>
+    <script src="../js/health-check.js"></script>
+    <script src="health-check.tests.js"></script>
+    <script>
+        (function () {
+            var results = window.runHealthCheckTests(window.CBHealthCheck, window.CB_HEALTH_CHECK_DATA);
+            var rows = document.getElementById('rows');
+            var failed = 0;
+            results.forEach(function (r) {
+                if (!r.pass) { failed += 1; }
+                var tr = document.createElement('tr');
+                [r.name, r.expected, r.got].forEach(function (text) {
+                    var td = document.createElement('td');
+                    td.textContent = text;
+                    tr.appendChild(td);
+                });
+                var td = document.createElement('td');
+                td.textContent = r.pass ? 'Pass' : 'Fail';
+                td.className = r.pass ? 'pass' : 'fail';
+                tr.appendChild(td);
+                rows.appendChild(tr);
+            });
+            var summary = document.getElementById('summary');
+            summary.textContent = failed ? failed + ' of ' + results.length + ' failed' : 'All ' + results.length + ' passed';
+            summary.className = failed ? 'fail' : 'pass';
+        })();
+    </script>
+</body>
+</html>

@@ -3,16 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cloud Bear Consulting | Microsoft 365 Security &amp; Optimization Services</title>
-    <meta name="description" content="Microsoft 365 isn't secure out of the box. Cloud Bear Consulting finds what's exposed and fixes it — security assessments, identity cleanup, licensing optimization, and ongoing management for small businesses.">
-    <!-- TEMPORARILY HIDDEN: page is unlinked from navigation and marked noindex.
-         To restore: delete the robots meta below and re-add the "Services" nav link
-         on index.html, m365-health-check.html and this page. -->
-    <meta name="robots" content="noindex, nofollow">
+    <title>Microsoft 365 Services and Prices | Cloud Bear Consulting</title>
+    <meta name="description" content="Fixed-price Microsoft 365 help for Alberta firms: a $2,500 Review with a refund promise, Fix-it Sprints, Copilot Ready and a monthly Care plan.">
     <link rel="canonical" href="https://www.cloudbearconsulting.com/services.html">
     <link rel="icon" href="/favicon.png" type="image/png">
-    <meta property="og:title" content="Cloud Bear Consulting | Microsoft 365 Security &amp; Optimization Services">
-    <meta property="og:description" content="Microsoft 365 isn't secure out of the box. Cloud Bear Consulting finds what's exposed and fixes it — security assessments, identity cleanup, licensing optimization, and ongoing management for small businesses.">
+    <meta property="og:title" content="Microsoft 365 Services and Prices | Cloud Bear Consulting">
+    <meta property="og:description" content="Fixed-price Microsoft 365 help for Alberta firms: a $2,500 Review with a refund promise, Fix-it Sprints, Copilot Ready and a monthly Care plan.">
     <meta property="og:url" content="https://www.cloudbearconsulting.com/services.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Cloud Bear Consulting">
@@ -24,500 +20,6 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="shared.css">
-    <style>
-        /* ==================== */
-        /* PAGE HEADER          */
-        /* ==================== */
-        .page-header {
-            padding: 195px 0 45px;
-            background: linear-gradient(135deg, #425B76 0%, #374A5E 100%);
-            color: var(--white);
-            text-align: center;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .page-header::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
-            opacity: 0.03;
-            pointer-events: none;
-        }
-
-        .page-header-offer {
-            font-size: 12px;
-            color: rgba(255, 255, 255, 0.45);
-            font-weight: 600;
-            letter-spacing: 0.12em;
-            text-transform: uppercase;
-            margin-bottom: 12px;
-            position: relative;
-            z-index: 1;
-        }
-
-        .page-header h1 {
-            font-size: clamp(36px, 5vw, 52px);
-            margin-bottom: 16px;
-            position: relative;
-            z-index: 1;
-        }
-
-        .page-header p {
-            font-size: 20px;
-            opacity: 0.9;
-            max-width: 640px;
-            margin: 0 auto;
-            position: relative;
-            z-index: 1;
-            line-height: 1.6;
-        }
-
-        /* ==================== */
-        /* SERVICE OFFERINGS    */
-        /* ==================== */
-        .offering {
-            padding: 100px 0;
-            background: var(--white);
-        }
-
-        .offering-alt {
-            background: var(--background-alt);
-        }
-
-        .offering-content {
-            max-width: 800px;
-            margin: 0 auto;
-        }
-
-        .offering-tagline {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            font-size: 13px;
-            font-weight: 700;
-            letter-spacing: 0.1em;
-            text-transform: uppercase;
-            color: var(--accent);
-            margin-bottom: 16px;
-        }
-
-        .offering h2 {
-            font-size: clamp(36px, 5vw, 48px);
-            color: var(--text-primary);
-            margin-bottom: 40px;
-            line-height: 1.15;
-        }
-
-        .offering h3 {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            font-size: 13px;
-            font-weight: 700;
-            letter-spacing: 0.09em;
-            text-transform: uppercase;
-            color: var(--text-secondary);
-            margin-top: 48px;
-            margin-bottom: 18px;
-        }
-
-        .offering-para {
-            font-size: 19px;
-            color: var(--text-secondary);
-            line-height: 1.8;
-            margin-bottom: 20px;
-        }
-
-        .offering-para:last-of-type {
-            margin-bottom: 0;
-        }
-
-        /* Pull quote / callout */
-        .callout {
-            border-left: 4px solid var(--primary);
-            padding: 16px 28px;
-            margin: 36px 0;
-            font-size: 22px;
-            font-weight: 600;
-            color: var(--text-primary);
-            line-height: 1.55;
-            font-style: normal;
-        }
-
-        /* Feature list (What we check / What's included) */
-        .feature-list {
-            list-style: none;
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-            margin: 0;
-            padding: 0;
-        }
-
-        .feature-item {
-            display: flex;
-            gap: 16px;
-            align-items: flex-start;
-            background: var(--white);
-            border-radius: 4px;
-            border: 1px solid rgba(0, 0, 0, 0.06);
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
-            padding: 16px 20px;
-            transition: box-shadow 0.3s var(--transition-smooth);
-        }
-
-        .feature-item:hover {
-            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
-        }
-
-        .feature-check {
-            flex: 0 0 28px;
-            width: 28px;
-            height: 28px;
-            background: var(--primary);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-top: 2px;
-        }
-
-        .feature-check svg {
-            width: 13px;
-            height: 13px;
-        }
-
-        .feature-text {
-            flex: 1;
-            min-width: 0;
-        }
-
-        .feature-text strong {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            font-size: 16px;
-            font-weight: 700;
-            color: var(--text-primary);
-            display: block;
-            margin-bottom: 4px;
-        }
-
-        .feature-text span {
-            font-size: 16px;
-            color: var(--text-secondary);
-            line-height: 1.65;
-        }
-
-        /* Plain-text feature item (no bold label) */
-        .feature-text p {
-            font-size: 16px;
-            color: var(--text-secondary);
-            line-height: 1.65;
-            margin: 0;
-        }
-
-        /* CTA block */
-        .offering-cta {
-            margin-top: 48px;
-            text-align: center;
-        }
-
-        /* ==================== */
-        /* TOOLS SHOWCASE       */
-        /* ==================== */
-        .tools-showcase {
-            padding: 100px 0;
-            background: var(--background-alt);
-        }
-
-        .tools-showcase h2 {
-            font-size: clamp(32px, 4vw, 44px);
-            text-align: center;
-            margin-bottom: 48px;
-        }
-
-        .tools-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 32px;
-            max-width: 800px;
-            margin: 0 auto;
-        }
-
-        .tool-card {
-            background: var(--white);
-            padding: 40px 32px;
-            border-radius: 4px;
-            border: 1px solid rgba(0, 0, 0, 0.06);
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
-            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .tool-card::before {
-            content: '';
-            position: absolute;
-            left: 0;
-            top: 0;
-            bottom: 0;
-            width: 4px;
-            background: var(--primary);
-            transform: scaleY(0);
-            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-        }
-
-        .tool-card:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
-        }
-
-        .tool-card:hover::before {
-            transform: scaleY(1);
-        }
-
-        .tool-card.sharepoint:hover::before { background: #0078D4; }
-        .tool-card.onedrive:hover::before   { background: #0364B8; }
-        .tool-card.teams:hover::before      { background: #5B5FC7; }
-        .tool-card.intune:hover::before     { background: #00A4EF; }
-
-        .tool-icon {
-            width: 64px;
-            height: 64px;
-            margin-bottom: 20px;
-            display: block;
-        }
-
-        .tool-name {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            font-size: 20px;
-            font-weight: 600;
-            color: var(--text-primary);
-            margin-bottom: 8px;
-        }
-
-        .tool-description {
-            font-size: 16px;
-            color: var(--text-secondary);
-            line-height: 1.6;
-        }
-
-        /* ==================== */
-        /* CERTIFICATIONS       */
-        /* ==================== */
-        .certifications {
-            padding: 100px 0;
-            background: var(--white);
-        }
-
-        .certifications h2 {
-            font-size: clamp(32px, 4vw, 44px);
-            text-align: center;
-            margin-bottom: 48px;
-        }
-
-        .certs-grid {
-            list-style: none;
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 18px;
-            padding: 0;
-            margin: 0 auto;
-            max-width: 720px;
-        }
-
-        .cert-card {
-            display: flex;
-            gap: 14px;
-            align-items: flex-start;
-            padding: 18px;
-            border: 0;
-            background: var(--white);
-            border-radius: 4px;
-            box-shadow: 0 10px 26px rgba(0, 0, 0, 0.08);
-            text-align: left;
-        }
-
-        .cert-icon {
-            width: 40px;
-            height: 40px;
-            flex: 0 0 40px;
-            border-radius: 10px;
-            background: var(--white);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            overflow: hidden;
-            padding: 4px;
-            box-shadow: 0 10px 22px rgba(0, 0, 0, 0.10);
-        }
-
-        .cert-badge {
-            width: 100%;
-            height: 100%;
-            object-fit: contain;
-            display: block;
-        }
-
-        .cert-name {
-            font-size: 16px;
-            font-weight: 700;
-            color: var(--text-primary);
-            line-height: 1.35;
-            margin-bottom: 2px;
-        }
-
-        .cert-code {
-            display: inline-block;
-            padding: 3px 10px;
-            border-radius: 999px;
-            background: rgba(66, 91, 118, 0.10);
-            color: #374A5E;
-            font-size: 12px;
-            font-weight: 800;
-            letter-spacing: 0.04em;
-            margin-right: 10px;
-            transform: translateY(-1px);
-        }
-
-        .cert-meta {
-            font-size: 13px;
-            color: var(--text-secondary);
-            line-height: 1.35;
-        }
-
-        /* ==================== */
-        /* FINAL CTA            */
-        /* ==================== */
-        .final-cta {
-            padding: 140px 0;
-            background: var(--accent, #425B76);
-            color: var(--white);
-            text-align: center;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .final-cta::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
-            opacity: 0.03;
-            pointer-events: none;
-        }
-
-        .final-cta .container {
-            position: relative;
-            z-index: 1;
-        }
-
-        .final-cta h2 {
-            font-size: clamp(36px, 5vw, 52px);
-            margin-bottom: 24px;
-        }
-
-        .final-cta p {
-            font-size: 20px;
-            opacity: 0.9;
-            margin-bottom: 48px;
-            max-width: 620px;
-            margin-left: auto;
-            margin-right: auto;
-            line-height: 1.65;
-        }
-
-        .final-cta .btn-primary {
-            font-size: 19px;
-            padding: 22px 52px;
-        }
-
-        .final-support {
-            margin-top: 24px;
-            font-size: 15px;
-            opacity: 0.7;
-        }
-
-        /* ==================== */
-        /* RESPONSIVE           */
-        /* ==================== */
-        @media (max-width: 1024px) {
-            .offering {
-                padding: 80px 0;
-            }
-        }
-
-        @media (max-width: 768px) {
-            .page-header {
-                padding: 175px 0 25px;
-            }
-
-            .offering {
-                padding: 80px 0;
-            }
-
-            .offering h2 {
-                margin-bottom: 28px;
-            }
-
-            .callout {
-                font-size: 20px;
-                padding: 14px 20px;
-            }
-
-            .tools-grid {
-                grid-template-columns: 1fr;
-                max-width: 500px;
-                margin-left: auto;
-                margin-right: auto;
-            }
-
-            .tools-showcase,
-            .certifications {
-                padding: 80px 0;
-            }
-
-            .final-cta {
-                padding: 100px 0;
-            }
-        }
-
-        @media (max-width: 480px) {
-            .offering {
-                padding: 64px 0;
-            }
-
-            .offering-para {
-                font-size: 17px;
-            }
-
-            .callout {
-                font-size: 18px;
-                padding: 12px 16px;
-            }
-
-            .feature-item {
-                padding: 14px 16px;
-            }
-
-            .feature-check {
-                flex: 0 0 24px;
-                width: 24px;
-                height: 24px;
-            }
-
-            .tool-card {
-                padding: 32px 24px;
-            }
-
-            .final-cta {
-                padding: 80px 0;
-            }
-        }
-    </style>
 </head>
 <body>
     <!-- Header -->
@@ -527,498 +29,189 @@
                 <a href="index.html" class="logo">
                     <img src="./CloudBearConsulting Logo/Font logo Png/Font logo Bg0.png" alt="Cloud Bear Consulting Logo">
                 </a>
-                <nav class="header-nav">
+                <nav class="header-nav" aria-label="Main">
                     <a href="index.html" class="nav-link">Home</a>
-                    <a href="m365-health-check.html" class="nav-link">M365 Health Check</a>
+                    <a href="services.html" class="nav-link active" aria-current="page">Services</a>
+                    <a href="m365-health-check.html" class="nav-link">Health Check</a>
                     <a href="https://outlook.office.com/book/FreeConsultations@cloudbearconsulting.com/?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer" class="btn btn-primary">BOOK YOUR FREE CALL</a>
                 </nav>
             </div>
         </div>
     </header>
 
-    <!-- Page Header -->
-    <section class="page-header">
-        <div class="container">
-            <p class="page-header-offer">M365 security assessments and hardening for small businesses.</p>
-            <h1>We Configure the Protection You're Already Paying For</h1>
-            <p>Microsoft 365 has the security tools built in. They're just not turned on. We find what's exposed, fix it, and make sure it stays that way.</p>
-        </div>
-    </section>
+    <main>
+        <!-- Hero -->
+        <section class="page-hero">
+            <div class="container">
+                <h1>Fixed prices, plain English, everything written down</h1>
+                <p>Every engagement starts small and only leads to the next step if it makes sense for you. You'll know the price before I start. Prices are in Canadian dollars, before GST.</p>
+            </div>
+        </section>
 
-    <!-- ===================================== -->
-    <!-- Section 1: M365 Security Assessment   -->
-    <!-- ===================================== -->
-    <section class="offering" id="security-assessment">
-        <div class="container">
-            <div class="offering-content">
-                <p class="offering-tagline">You assumed Microsoft made it safe. Find out what they left for you to do.</p>
-                <h2>M365 Security Assessment</h2>
-
-                <div>
-                    <p class="offering-para">Most small businesses trust that Microsoft 365 is secure from the start. It's not. MFA isn't enforced. Former employees still have active accounts. Sensitive files are accessible to people who left two years ago.</p>
-                    <p class="offering-para">The security features are in your subscription. They're paid for every month. They just haven't been turned on.</p>
-                    <p class="offering-para">And most don't find out until something goes wrong.</p>
-                </div>
-
-                <h3>What we do.</h3>
-                <p class="offering-para">We review your entire Microsoft 365 environment — identity, access, email protection, device security — and tell you exactly where you're exposed. Not a scan. Not an automated report. A hands-on review by someone who knows what to look for.</p>
-
-                <h3>What we check.</h3>
-                <ul class="feature-list" role="list">
-                    <li class="feature-item">
-                        <div class="feature-check" aria-hidden="true">
-                            <svg viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M2 7L5 10L11 3" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                        </div>
-                        <div class="feature-text">
-                            <p>Whether MFA is actually enforced (not just "available")</p>
-                        </div>
-                    </li>
-                    <li class="feature-item">
-                        <div class="feature-check" aria-hidden="true">
-                            <svg viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M2 7L5 10L11 3" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                        </div>
-                        <div class="feature-text">
-                            <p>Every former employee's account — are they fully offboarded, or just forgotten?</p>
-                        </div>
-                    </li>
-                    <li class="feature-item">
-                        <div class="feature-check" aria-hidden="true">
-                            <svg viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M2 7L5 10L11 3" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                        </div>
-                        <div class="feature-text">
-                            <p>Conditional Access — are logins being verified, or is the front door wide open?</p>
-                        </div>
-                    </li>
-                    <li class="feature-item">
-                        <div class="feature-check" aria-hidden="true">
-                            <svg viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M2 7L5 10L11 3" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                        </div>
-                        <div class="feature-text">
-                            <p>Defender configurations — turned on, or just licensed?</p>
-                        </div>
-                    </li>
-                    <li class="feature-item">
-                        <div class="feature-check" aria-hidden="true">
-                            <svg viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M2 7L5 10L11 3" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                        </div>
-                        <div class="feature-text">
-                            <p>SharePoint and OneDrive permissions — who can see what, and should they?</p>
-                        </div>
-                    </li>
-                    <li class="feature-item">
-                        <div class="feature-check" aria-hidden="true">
-                            <svg viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M2 7L5 10L11 3" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                        </div>
-                        <div class="feature-text">
-                            <p>Email protection — are phishing and spoofing defences actually working?</p>
-                        </div>
-                    </li>
-                </ul>
-
-                <h3>What you get.</h3>
-                <p class="offering-para">A prioritized findings report. Not 40 pages of jargon — a clear scorecard that shows where you were, where you are, and what to fix first. We rank every finding by risk and give you a remediation plan you can act on — starting with the quick wins that close the biggest gaps fastest.</p>
-
-                <h3>What this costs.</h3>
-                <p class="offering-para">For about the price of one unused software licence per employee, you'll know exactly where your security gaps are and have a plan to close them. Most environments take 1–2 weeks to assess.</p>
-
-                <div class="offering-cta">
-                    <a href="https://outlook.office.com/book/FreeConsultations@cloudbearconsulting.com/?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer" class="btn btn-primary">BOOK A SECURITY ASSESSMENT →</a>
+        <!-- Price summary -->
+        <section class="page-section">
+            <div class="container">
+                <div class="page-narrow">
+                    <h2 class="sr-only">Price summary</h2>
+                    <div class="table-wrap">
+                        <table class="price-table">
+                            <thead>
+                                <tr><th scope="col">Step</th><th scope="col">Price</th><th scope="col">Time</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><th scope="row">Microsoft 365 Health Check</th><td>Free</td><td>About 10 minutes</td></tr>
+                                <tr><th scope="row">Email security check</th><td>Free</td><td>A one-paragraph reply by email</td></tr>
+                                <tr><th scope="row">Fit call</th><td>Free</td><td>20 minutes</td></tr>
+                                <tr><th scope="row">Microsoft 365 Review</th><td>$2,500 up to 25 users; $3,900 for 26 to 50</td><td>10 business days</td></tr>
+                                <tr><th scope="row">Fix-it Sprint</th><td>Fixed quote, usually $4,000 to $9,000</td><td>2 to 4 weeks</td></tr>
+                                <tr><th scope="row">Copilot Ready</th><td>$7,500</td><td>8 weeks</td></tr>
+                                <tr><th scope="row">Cloud Bear Care</th><td>$450 a month up to 25 users; $750 for 26 to 50</td><td>Ongoing, 6-month minimum</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- ========================================= -->
-    <!-- Section 2: Copilot Readiness Assessment   -->
-    <!-- ========================================= -->
-    <section class="offering offering-alt" id="copilot-readiness">
-        <div class="container">
-            <div class="offering-content">
-                <p class="offering-tagline">Copilot doesn't create security problems. It amplifies the ones you already have.</p>
-                <h2>Copilot Readiness Assessment</h2>
-
-                <div>
-                    <p class="offering-para">Microsoft Copilot is powerful. It searches your files, reads your emails, scans your SharePoint. It finds things fast.</p>
-                    <p class="offering-para">That's exactly the problem.</p>
-                    <p class="offering-para">Every permission gap in your environment — every file shared too broadly, every former employee's account still lingering, every SharePoint site open to "everyone" — becomes an active risk the moment Copilot goes live. What used to be a quiet misconfiguration becomes a searchable, surfaceable vulnerability.</p>
-                </div>
-
-                <p class="offering-para">If a junior employee can technically access the finance team's SharePoint site, that's a permissions issue. But it's a theoretical one — they'd have to know it exists, navigate to it, and open the right files. Turn on Copilot, and that same employee can ask "show me salary information" and get results in seconds.</p>
-                <p class="offering-para">That's not a Copilot problem. That's a permissions problem that Copilot made impossible to ignore.</p>
-
-                <h3>What we do.</h3>
-                <p class="offering-para">Before you deploy Copilot, we review the foundations it depends on — identity, access, and permissions across your entire Microsoft 365 environment. We find the gaps that Copilot would exploit and close them first.</p>
-
-                <h3>What we check.</h3>
-                <ul class="feature-list" role="list">
-                    <li class="feature-item">
-                        <div class="feature-check" aria-hidden="true">
-                            <svg viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M2 7L5 10L11 3" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                        </div>
-                        <div class="feature-text">
-                            <strong>Permissions audit</strong>
-                            <span>Who can access what across SharePoint, OneDrive, and Teams? We find the oversharing: sites open to "Everyone except external users," files shared org-wide, inherited permissions nobody reviewed.</span>
-                        </div>
-                    </li>
-                    <li class="feature-item">
-                        <div class="feature-check" aria-hidden="true">
-                            <svg viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M2 7L5 10L11 3" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                        </div>
-                        <div class="feature-text">
-                            <strong>Identity hygiene</strong>
-                            <span>Are former employees fully removed? Are shared accounts and service accounts locked down? Every active identity is a potential Copilot user.</span>
-                        </div>
-                    </li>
-                    <li class="feature-item">
-                        <div class="feature-check" aria-hidden="true">
-                            <svg viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M2 7L5 10L11 3" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                        </div>
-                        <div class="feature-text">
-                            <strong>Access controls</strong>
-                            <span>Is Conditional Access enforcing who can log in, from where, on what device? Without this, Copilot access is uncontrolled.</span>
-                        </div>
-                    </li>
-                    <li class="feature-item">
-                        <div class="feature-check" aria-hidden="true">
-                            <svg viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M2 7L5 10L11 3" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                        </div>
-                        <div class="feature-text">
-                            <strong>Sensitivity labels</strong>
-                            <span>Are your most sensitive documents classified and protected? If not, Copilot treats them the same as everything else.</span>
-                        </div>
-                    </li>
-                </ul>
-
-                <h3>What you get.</h3>
-                <p class="offering-para">A Copilot Readiness Report that shows your current state, the specific risks Copilot would amplify, and a prioritized remediation plan. We don't just tell you what's wrong — we sequence the fixes so you can deploy Copilot with confidence, not anxiety.</p>
-
-                <div class="offering-cta">
-                    <a href="https://outlook.office.com/book/FreeConsultations@cloudbearconsulting.com/?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GET COPILOT-READY →</a>
+        <!-- Start for free -->
+        <section class="page-section page-section-alt">
+            <div class="container">
+                <h2>Start for free</h2>
+                <div class="card-grid">
+                    <div class="card">
+                        <h3>Microsoft 365 Health Check</h3>
+                        <p>18 plain questions on this site, about 10 minutes, with a score for six areas.</p>
+                        <p class="card-action"><a href="m365-health-check.html">Take the Health Check</a></p>
+                    </div>
+                    <div class="card">
+                        <h3>Email security check</h3>
+                        <p>I look up your domain's public email security settings (SPF, DKIM and DMARC, the records that stop people sending fake email as you) from the outside and send you a one-paragraph result. I need no access to your systems.</p>
+                        <p class="card-action"><a href="mailto:enquiries@cloudbearconsulting.com?subject=Email%20security%20check">Ask for one</a></p>
+                    </div>
+                    <div class="card">
+                        <h3>Fit call</h3>
+                        <p>20 minutes on your results and your biggest Microsoft 365 headache, ending in a clear yes, no or not yet.</p>
+                        <p class="card-action"><a href="https://outlook.office.com/book/FreeConsultations@cloudbearconsulting.com/?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer">Book a free 20-minute call</a></p>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- =========================================== -->
-    <!-- Section 3: Offboarding & Identity Cleanup   -->
-    <!-- =========================================== -->
-    <section class="offering" id="identity-cleanup">
-        <div class="container">
-            <div class="offering-content">
-                <p class="offering-tagline">They left the company. They didn't leave your systems.</p>
-                <h2>Offboarding &amp; Identity Cleanup</h2>
-
-                <div>
-                    <p class="offering-para">Someone leaves your organisation. HR sends an email. IT disables the account. Done.</p>
-                    <p class="offering-para">Except it's not done. The account is disabled but not deleted. The licence is still assigned — you're paying for it every month. Their OneDrive is still there, full of files, some shared with external contacts. Their mailbox is still receiving messages. Their permissions on SharePoint, Teams, and shared drives haven't changed. Their device is still enrolled.</p>
-                    <p class="offering-para">Nobody notices because nobody checks. It's not on anyone's task list. And because nothing visibly goes wrong, it stays that way for months. Sometimes years.</p>
-                </div>
-
-                <blockquote class="callout">This is the most expensive problem nobody's looking at.</blockquote>
-
-                <p class="offering-para">It's expensive twice. First, you're paying for licences assigned to people who don't work for you anymore. Second — and this is the one that should keep you up at night — every one of those accounts is a door. A door with a key still under the mat.</p>
-
-                <h3>What we do.</h3>
-                <p class="offering-para">We audit every identity in your Microsoft 365 environment and answer three questions: Who has access? Should they? And what's the blast radius if that account is compromised?</p>
-
-                <h3>What we check.</h3>
-                <ul class="feature-list" role="list">
-                    <li class="feature-item">
-                        <div class="feature-check" aria-hidden="true">
-                            <svg viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M2 7L5 10L11 3" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                        </div>
-                        <div class="feature-text">
-                            <strong>Ghost accounts</strong>
-                            <span>Every disabled, inactive, or orphaned account that's still consuming a licence or retaining access. We find them all.</span>
-                        </div>
-                    </li>
-                    <li class="feature-item">
-                        <div class="feature-check" aria-hidden="true">
-                            <svg viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M2 7L5 10L11 3" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                        </div>
-                        <div class="feature-text">
-                            <strong>Incomplete offboarding</strong>
-                            <span>The account was disabled, but was the licence reclaimed? Were SharePoint permissions revoked? Was the OneDrive transferred or wiped? Was the mailbox converted or removed? Was the device unenrolled from Intune? Most organisations get one or two of these right. Almost nobody gets all of them.</span>
-                        </div>
-                    </li>
-                    <li class="feature-item">
-                        <div class="feature-check" aria-hidden="true">
-                            <svg viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M2 7L5 10L11 3" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                        </div>
-                        <div class="feature-text">
-                            <strong>Shared and service accounts</strong>
-                            <span>The accounts that don't belong to anyone specific are often the least governed and the most dangerous. We identify every one and assess how they're secured.</span>
-                        </div>
-                    </li>
-                    <li class="feature-item">
-                        <div class="feature-check" aria-hidden="true">
-                            <svg viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M2 7L5 10L11 3" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                        </div>
-                        <div class="feature-text">
-                            <strong>Permission inheritance</strong>
-                            <span>Former employees whose access was granted through group memberships that were never cleaned up. They're gone, but their permissions aren't.</span>
-                        </div>
-                    </li>
-                </ul>
-
-                <h3>What you get.</h3>
-                <p class="offering-para">A full identity hygiene report: every account that shouldn't exist, every licence you can reclaim, every permission that should have been revoked and wasn't. Plus a remediation plan — prioritised by risk, with the quick wins flagged so you can start closing gaps immediately.</p>
-                <p class="offering-para">Most clients recover the cost of this engagement in reclaimed licences alone.</p>
-
-                <div class="offering-cta">
-                    <a href="https://outlook.office.com/book/FreeConsultations@cloudbearconsulting.com/?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer" class="btn btn-primary">CLEAN UP YOUR IDENTITIES →</a>
+        <!-- Microsoft 365 Review -->
+        <section class="page-section">
+            <div class="container">
+                <div class="page-narrow">
+                    <h2>Microsoft 365 Review, from $2,500</h2>
+                    <p>A read-only look at how your Microsoft 365 is set up. I change nothing. You get a plain-English report you can hand to your owner or your board.</p>
+                    <p><strong>What I look at:</strong> licences, sign-in and admin accounts, email security, file sharing, devices, and how a leaver loses access today.</p>
+                    <p><strong>What you get:</strong> a red, amber and green summary, a list of quick wins, a go, conditional go or not-yet verdict on Copilot, and a fixed quote for the Fix-it Sprint.</p>
+                    <p><strong>How it runs:</strong> a 45-minute kickoff, 10 business days of work, then a 45-minute findings call.</p>
+                    <p><strong>Price:</strong> $2,500 for up to 25 users; $3,900 for 26 to 50. Over 50? Ask me.</p>
+                    <div class="callout">
+                        <p><strong>Refund promise.</strong> If you don't think the findings were worth the fee, tell me within 7 days of the findings call and I'll refund it in full.</p>
+                    </div>
+                    <p><strong>Credit:</strong> The full Review fee comes off your Fix-it Sprint if you book it within 30 days of the findings call.</p>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- ========================================= -->
-    <!-- Section 4: Ongoing Security Management    -->
-    <!-- ========================================= -->
-    <section class="offering offering-alt" id="ongoing-security">
-        <div class="container">
-            <div class="offering-content">
-                <p class="offering-tagline">An assessment tells you where you stand. This keeps you there.</p>
-                <h2>Ongoing Security Management</h2>
-
-                <div>
-                    <p class="offering-para">Here's what usually happens after a security assessment.</p>
-                    <p class="offering-para">We hand over the report. The client fixes the urgent items. Momentum carries them through the first few weeks. Then other priorities take over. Three months later, a new employee is onboarded without MFA. A contractor gets broad SharePoint access "temporarily." Someone leaves and their account lingers. The gaps start reopening.</p>
-                    <p class="offering-para">Not because anyone was careless. Because security isn't anyone's full-time job.</p>
-                </div>
-
-                <p class="offering-para">This isn't a monitoring dashboard you'll never check. It's not an automated scan that sends you alerts you don't understand. It's a person — someone who already knows your environment — keeping it secure on an ongoing basis.</p>
-
-                <h3>What's included.</h3>
-                <ul class="feature-list" role="list">
-                    <li class="feature-item">
-                        <div class="feature-check" aria-hidden="true">
-                            <svg viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M2 7L5 10L11 3" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                        </div>
-                        <div class="feature-text">
-                            <strong>Monthly security review</strong>
-                            <span>We check what changed since last month. New accounts, modified permissions, policy changes, licence assignments, Defender alerts. If something drifted, we catch it before it becomes a problem.</span>
-                        </div>
-                    </li>
-                    <li class="feature-item">
-                        <div class="feature-check" aria-hidden="true">
-                            <svg viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M2 7L5 10L11 3" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                        </div>
-                        <div class="feature-text">
-                            <strong>Offboarding verification</strong>
-                            <span>Every time someone leaves, we verify the full offboarding checklist was completed. Account disabled, licence reclaimed, permissions revoked, device unenrolled, mailbox handled. Not just the first step — all of them.</span>
-                        </div>
-                    </li>
-                    <li class="feature-item">
-                        <div class="feature-check" aria-hidden="true">
-                            <svg viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M2 7L5 10L11 3" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                        </div>
-                        <div class="feature-text">
-                            <strong>Onboarding baseline</strong>
-                            <span>New employees get the right security posture from day one. Correct licence, MFA enforced, Conditional Access applied, device enrolled. No "we'll get to that later."</span>
-                        </div>
-                    </li>
-                    <li class="feature-item">
-                        <div class="feature-check" aria-hidden="true">
-                            <svg viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M2 7L5 10L11 3" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                        </div>
-                        <div class="feature-text">
-                            <strong>Configuration drift detection</strong>
-                            <span>Policies get changed. Exclusions get added. Someone turns something off to troubleshoot and forgets to turn it back on. We catch these before they compound.</span>
-                        </div>
-                    </li>
-                    <li class="feature-item">
-                        <div class="feature-check" aria-hidden="true">
-                            <svg viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M2 7L5 10L11 3" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                        </div>
-                        <div class="feature-text">
-                            <strong>Quarterly posture report</strong>
-                            <span>A clear summary for your leadership: here's your security posture, here's what changed, here's what we addressed. The kind of document that answers the board's questions before they ask.</span>
-                        </div>
-                    </li>
-                </ul>
-
-                <h3>What's not included — and why.</h3>
-                <p class="offering-para">This isn't a helpdesk. We don't reset passwords or troubleshoot Outlook. That's your IT provider's job, and they're better at it than we are. We do one thing: we keep your Microsoft 365 environment secure.</p>
-
-                <h3>What this costs.</h3>
-                <p class="offering-para">A few dollars per user per month — less than most organisations spend on a single unused software subscription. Flat monthly number. No timesheets, no surprise invoices, no meter running every time you ask a question.</p>
-
-                <div class="offering-cta">
-                    <a href="https://outlook.office.com/book/FreeConsultations@cloudbearconsulting.com/?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer" class="btn btn-primary">KEEP YOUR ENVIRONMENT SECURE →</a>
+        <!-- Fix-it Sprint -->
+        <section class="page-section page-section-alt">
+            <div class="container">
+                <div class="page-narrow">
+                    <h2>Fix-it Sprint, fixed quote</h2>
+                    <p>I fix the important findings from your Review: a second sign-in step for everyone, admin accounts tidied up, sharing cleaned up, devices brought under management and a leaver checklist your office can follow.</p>
+                    <p><strong>Price:</strong> a fixed quote in your Review report, usually $4,000 to $9,000.</p>
+                    <p><strong>Time:</strong> 2 to 4 weeks. Every change is written down for you.</p>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Tools Showcase (supporting, demoted) -->
-    <section class="tools-showcase">
-        <div class="container">
-            <h2>The Tools Already in Your Subscription</h2>
-            <div class="tools-grid">
-                <div class="tool-card sharepoint">
-                    <img src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20251008.001/assets/brand-icons/product/svg/sharepoint_48x1.svg"
-                         alt="SharePoint logo"
-                         class="tool-icon"
-                         width="64"
-                         height="64"
-                         loading="lazy">
-                    <h3 class="tool-name">SharePoint</h3>
-                    <p class="tool-description">Your team has files in email, desktops, and shared drives nobody remembers. We put them in one place with a search that actually works.</p>
-                </div>
-                <div class="tool-card onedrive">
-                    <img src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20251008.001/assets/brand-icons/product/svg/onedrive_48x1.svg"
-                         alt="OneDrive logo"
-                         class="tool-icon"
-                         width="64"
-                         height="64"
-                         loading="lazy">
-                    <h3 class="tool-name">OneDrive</h3>
-                    <p class="tool-description">Right now if an employee's laptop dies, their files die with it. We make every file auto-save to the cloud so nothing is ever lost.</p>
-                </div>
-                <div class="tool-card teams">
-                    <img src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20251008.001/assets/brand-icons/product/svg/teams_48x1.svg"
-                         alt="Microsoft Teams logo"
-                         class="tool-icon"
-                         width="64"
-                         height="64"
-                         loading="lazy">
-                    <h3 class="tool-name">Teams</h3>
-                    <p class="tool-description">Your team emails a file, someone edits it, emails it back, and now there are four versions. We set up Teams so everyone edits the same document at the same time.</p>
-                </div>
-                <div class="tool-card intune">
-                    <img src="https://www.microsoft.com/content/dam/microsoft/bade/images/photography/en-us/1069395-products-intune-icon-50x50.png"
-                         alt="Microsoft Intune logo"
-                         class="tool-icon"
-                         width="64"
-                         height="64"
-                         loading="lazy">
-                    <h3 class="tool-name">Intune</h3>
-                    <p class="tool-description">An employee loses their phone with company email on it. Can you wipe it remotely right now? We make sure the answer is yes.</p>
+        <!-- Copilot Ready -->
+        <section class="page-section">
+            <div class="container">
+                <div class="page-narrow">
+                    <h2>Copilot Ready, $7,500</h2>
+                    <p>Eight weeks to find out if Copilot earns its keep: your files and sharing checked first, a 10 to 15 person pilot, two real uses built with your team, one staff champion trained and a check-in 60 days later. Copilot licences are bought from Microsoft separately.</p>
+                    <!-- From Feb 8, 2027, add: <p><a href="copilot-ready.html">More about Copilot Ready</a></p> -->
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Certifications -->
-    <section class="certifications">
-        <div class="container">
-            <h2>Microsoft Certifications</h2>
-            <ul class="certs-grid" role="list">
-                <li class="cert-card">
-                    <div class="cert-icon" aria-hidden="true">
-                        <img class="cert-badge" loading="lazy" decoding="async" width="32" height="32" alt="MS-700 badge" src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg" />
-                    </div>
-                    <div>
-                        <div class="cert-name"><span class="cert-code">MS-700</span>Microsoft 365 Certified: Teams Administrator Associate</div>
-                        <div class="cert-meta">Associate</div>
-                    </div>
-                </li>
-                <li class="cert-card">
-                    <div class="cert-icon" aria-hidden="true">
-                        <img class="cert-badge" loading="lazy" decoding="async" width="32" height="32" alt="AI-900 badge" src="https://images.credly.com/size/680x680/images/4136ced8-75d5-4afb-8677-40b6236e2672/azure-ai-fundamentals-600x600.png" />
-                    </div>
-                    <div>
-                        <div class="cert-name"><span class="cert-code">AI-900</span>Microsoft Certified: Azure AI Fundamentals</div>
-                        <div class="cert-meta">Fundamentals</div>
-                    </div>
-                </li>
-                <li class="cert-card">
-                    <div class="cert-icon" aria-hidden="true">
-                        <img class="cert-badge" loading="lazy" decoding="async" width="32" height="32" alt="SC-900 badge" src="https://images.credly.com/size/680x680/images/fc1352af-87fa-4947-ba54-398a0e63322e/security-compliance-and-identity-fundamentals-600x600.png" />
-                    </div>
-                    <div>
-                        <div class="cert-name"><span class="cert-code">SC-900</span>Microsoft Certified: Security, Compliance, and Identity Fundamentals</div>
-                        <div class="cert-meta">Fundamentals</div>
-                    </div>
-                </li>
-                <li class="cert-card">
-                    <div class="cert-icon" aria-hidden="true">
-                        <img class="cert-badge" loading="lazy" decoding="async" width="32" height="32" alt="MS-900 badge" src="https://images.credly.com/size/680x680/images/0c6d9839-f468-4adc-987d-5cfae4a9ee67/image.png" />
-                    </div>
-                    <div>
-                        <div class="cert-name"><span class="cert-code">MS-900</span>Microsoft 365 Certified: Fundamentals</div>
-                        <div class="cert-meta">Fundamentals</div>
-                    </div>
-                </li>
-                <li class="cert-card">
-                    <div class="cert-icon" aria-hidden="true">
-                        <img class="cert-badge" loading="lazy" decoding="async" width="32" height="32" alt="AB-900 badge" src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg" />
-                    </div>
-                    <div>
-                        <div class="cert-name"><span class="cert-code">AB-900</span>Microsoft 365 Certified: Copilot and Agent Administration Fundamentals</div>
-                        <div class="cert-meta">Fundamentals</div>
-                    </div>
-                </li>
-                <li class="cert-card">
-                    <div class="cert-icon" aria-hidden="true">
-                        <img class="cert-badge" loading="lazy" decoding="async" width="32" height="32" alt="AB-730 badge" src="https://learn.microsoft.com/en-us/media/learn/certification/badges/ai-business-professional.svg" />
-                    </div>
-                    <div>
-                        <div class="cert-name"><span class="cert-code">AB-730</span>Microsoft Certified: AI Business Professional</div>
-                        <div class="cert-meta">Professional</div>
-                    </div>
-                </li>
-                <li class="cert-card">
-                    <div class="cert-icon" aria-hidden="true">
-                        <img class="cert-badge" loading="lazy" decoding="async" width="32" height="32" alt="AB-731 badge" src="https://learn.microsoft.com/en-us/media/learn/certification/badges/ai-transformation-leader.svg" />
-                    </div>
-                    <div>
-                        <div class="cert-name"><span class="cert-code">AB-731</span>Microsoft Certified: AI Transformation Leader</div>
-                        <div class="cert-meta">Leader</div>
-                    </div>
-                </li>
-            </ul>
-        </div>
-    </section>
-
-    <!-- Final CTA -->
-    <section class="final-cta" id="book-call">
-        <div class="container">
-            <h2>Find Out What You Don't Know</h2>
-            <p>Book a free call. Tell us what's worrying you — or what you're not sure about. No sales pitch. Just a real conversation about where your environment stands.</p>
-            <div>
-                <a href="https://outlook.office.com/book/FreeConsultations@cloudbearconsulting.com/?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer" class="btn btn-primary">BOOK YOUR FREE CALL →</a>
+        <!-- Cloud Bear Care -->
+        <section class="page-section page-section-alt">
+            <div class="container">
+                <div class="page-narrow">
+                    <h2>Cloud Bear Care, from $450 a month</h2>
+                    <p>Keep it the way we left it. Every month I check for settings that drifted, new admins, risky sharing links and licence changes. Every quarter we review it together, and you get next-business-day replies from a named person.</p>
+                    <p><strong>Price:</strong> $450 a month for up to 25 users, with 2 advisory hours; $750 a month for 26 to 50, with 4 hours. Six-month minimum.</p>
+                    <p>Care works alongside your help desk, not in place of it.</p>
+                </div>
             </div>
-            <p class="final-support">No obligation. No jargon. Just answers.</p>
+        </section>
+
+        <!-- Offers -->
+        <section class="page-section">
+            <div class="container">
+                <div class="page-narrow">
+                    <h2>Offers</h2>
+                    <p><strong>Registered charities:</strong> 15% off Fix-it Sprints and Copilot Ready.</p>
+                    <!-- Founding clients: remove this paragraph once three are signed. -->
+                    <p><strong>Founding clients:</strong> I'm taking three founding clients at half price for the Review, $1,250 for up to 25 users. In return, I'll ask for honest feedback and, if you're happy, a short quote. <a href="mailto:enquiries@cloudbearconsulting.com?subject=Founding%20client%20place">Ask about a founding place</a></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- What I don't do -->
+        <section class="page-section page-section-alt">
+            <div class="container">
+                <div class="page-narrow">
+                    <h2>What I don't do</h2>
+                    <p>I don't run a help desk, sell hardware, look after networks or on-site servers, or write custom software. If that's what you need, I'll point you to someone good.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Closing -->
+        <section class="page-final">
+            <div class="container">
+                <h2>Not sure which step fits?</h2>
+                <p>Take the Health Check, or book 20 minutes and I'll tell you honestly.</p>
+                <div class="cta-row">
+                    <a href="m365-health-check.html" class="btn btn-primary">Take the free Health Check</a>
+                    <a href="https://outlook.office.com/book/FreeConsultations@cloudbearconsulting.com/?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Book a free 20-minute call</a>
+                </div>
+                <p class="btn-note" style="color: rgba(255, 255, 255, 0.85);">About 10 minutes. No passwords or admin access needed.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Bear Notes signup -->
+    <section class="bear-notes" aria-labelledby="bear-notes-title">
+        <div class="container">
+            <div class="bear-notes-inner">
+                <div class="bear-notes-copy">
+                    <h2 id="bear-notes-title">One Microsoft 365 fix a week, in plain English.</h2>
+                    <p>Bear Notes arrives Friday mornings, in under 200 words. Unsubscribe any time.</p>
+                </div>
+                <form class="bear-notes-form" data-bear-notes novalidate>
+                    <div class="bn-field">
+                        <label for="bn-name">First name</label>
+                        <input type="text" id="bn-name" name="name" autocomplete="given-name" maxlength="80" required>
+                    </div>
+                    <div class="bn-field">
+                        <label for="bn-email">Email</label>
+                        <input type="email" id="bn-email" name="email" autocomplete="email" maxlength="254" required>
+                    </div>
+                    <div class="bn-trap" aria-hidden="true">
+                        <label for="bn-website">Leave this empty</label>
+                        <input type="text" id="bn-website" name="website" tabindex="-1" autocomplete="off">
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send me Bear Notes</button>
+                    <p class="bn-small">By signing up you agree to get Bear Notes from Cloud Bear Consulting. See the <a href="privacy.html">privacy policy</a>.</p>
+                    <p class="bn-message" role="alert" hidden></p>
+                </form>
+            </div>
         </div>
     </section>
 
@@ -1031,35 +224,17 @@
                         <img src="./CloudBearConsulting Logo/Font logo Png/Font logo BgGr.png" alt="Cloud Bear Consulting Logo">
                     </div>
                 </div>
-                <div class="footer-contact">
-                    <a href="mailto:enquiries@cloudbearconsulting.com" class="footer-email">enquiries@cloudbearconsulting.com</a>
-                    <div class="footer-social">
-                        <a href="https://www.linkedin.com/company/cloud-bear-consulting-inc/?viewAsMember=true" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" fill="currentColor"/>
-                                <rect x="2" y="9" width="4" height="12" fill="currentColor"/>
-                                <circle cx="4" cy="4" r="2" fill="currentColor"/>
-                            </svg>
-                        </a>
-                    </div>
-                </div>
+                <p class="footer-line footer-tagline">Cloud Bear Consulting. Microsoft 365, set up properly.</p>
+                <p class="footer-line">Canmore, Alberta · <a href="mailto:enquiries@cloudbearconsulting.com">enquiries@cloudbearconsulting.com</a> · <a href="https://www.linkedin.com/company/cloud-bear-consulting-inc/?viewAsMember=true" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
+                <p class="footer-line"><a href="services.html">Services</a> · <a href="m365-health-check.html">Health Check</a> · <a href="privacy.html">Privacy</a></p>
+                <p class="footer-line footer-legal">Cloud Bear Consulting is independent and isn't affiliated with Microsoft. Microsoft 365 and Copilot are trademarks of Microsoft.</p>
             </div>
             <div class="footer-bottom">
-                &copy; 2026 Cloud Bear Consulting. All rights reserved.
+                &copy; <span data-year>2026</span> Cloud Bear Consulting. All rights reserved.
             </div>
         </div>
     </footer>
 
-    <script>
-        // Header scroll effect
-        const header = document.querySelector('.header');
-        window.addEventListener('scroll', () => {
-            if (window.pageYOffset > 100) {
-                header.style.boxShadow = '0 2px 20px rgba(0,0,0,0.1)';
-            } else {
-                header.style.boxShadow = 'none';
-            }
-        });
-    </script>
+    <script src="js/site.js"></script>
 </body>
 </html>

@@ -2,12 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.cloudbearconsulting.com/</loc>
-    <lastmod>2026-02-06</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.cloudbearconsulting.com/m365-health-check</loc>
-    <lastmod>2026-09-14</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.cloudbearconsulting.com/services.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.cloudbearconsulting.com/privacy.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.3</priority>
   </url>
 </urlset>
