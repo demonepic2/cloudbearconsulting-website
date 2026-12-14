@@ -419,6 +419,13 @@ body.hc-active .hc-active-title {
     margin-top: 0;
 }
 
+.hc-email-intro {
+    margin-bottom: 20px;
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--text-secondary);
+}
+
 .hc-field {
     margin-bottom: 16px;
 }

@@ -258,11 +258,12 @@
             exitNoM365: 'This check is built for Microsoft 365, so it won’t tell you much yet. If you’re thinking of moving to Microsoft 365, book a free 20-minute call and I’ll tell you what to set up from day one.',
             badLink: 'This results link doesn’t look right',
             form: {
-                heading: 'Get a copy of your results',
+                heading: 'Get your results and the checklist by email',
+                intro: 'I’ll send these results and the printable Health Check checklist to your inbox, plus a few short follow-up emails about them. Your results stay on this page either way.',
                 bearNotes: 'Also send me Bear Notes: one Microsoft 365 fix a week, Friday mornings. Unsubscribe any time.',
-                button: 'Email my results',
+                button: 'Email me my results and the checklist',
                 notice: 'I’ll use these details to send your results and a few short follow-up emails about them over the next two weeks. Unsubscribe any time.',
-                success: 'Sent. It should arrive in a few minutes; check your junk folder if it doesn’t.',
+                success: 'Sent. Your results and the checklist should arrive in a few minutes; check your junk folder if they don’t.',
                 error: 'That didn’t go through. Your results are still here. Try again, or email enquiries@cloudbearconsulting.com and I’ll send them myself.'
             }
         }

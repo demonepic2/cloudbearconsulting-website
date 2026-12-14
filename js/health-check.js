@@ -3,7 +3,7 @@
  * Wording and weights live in health-check-data.js.
  *
  * Privacy: answers are scored in the browser. Nothing is sent anywhere
- * unless the person submits the "Email my results" form. Progress is kept
+ * unless the person submits the email form on the results. Progress is kept
  * in sessionStorage (key cb_hc_v1) so a refresh doesn't lose it. No cookies.
  */
 (function (root) {
@@ -551,7 +551,10 @@
             wrap.appendChild(el('p', { 'class': 'hc-band-text', text: text.notSureNote.replace('[n]', String(result.notSure)) }));
         }
 
-        // 4: first three fixes.
+        // 4: email the results and the checklist.
+        wrap.appendChild(renderEmailForm());
+
+        // 5: first three fixes.
         wrap.appendChild(el('h3', { text: 'Your first three fixes' }));
         if (result.fixes.length) {
             wrap.appendChild(el('ol', { 'class': 'hc-fixes' }, result.fixes.map(function (fix) {
@@ -561,7 +564,7 @@
             wrap.appendChild(el('p', { 'class': 'hc-all-clear', text: text.allClear }));
         }
 
-        // 5: six area cards.
+        // 6: six area cards.
         wrap.appendChild(el('h3', { 'class': 'hc-sr-only', text: 'Your six areas' }));
         wrap.appendChild(el('ul', { 'class': 'hc-cards' }, result.areas.map(function (area, areaIndex) {
             var bandInfo = DATA.areaBands[area.band];
@@ -589,9 +592,6 @@
                 answers
             ]);
         })));
-
-        // 6: email a copy.
-        wrap.appendChild(renderEmailForm());
 
         // 7 and 8: talk it through, price line.
         wrap.appendChild(el('div', { 'class': 'hc-talk hc-no-print' }, [
@@ -644,6 +644,7 @@
         var f = DATA.text.form;
         var box = el('div', { 'class': 'hc-email hc-no-print' });
         box.appendChild(el('h3', { text: f.heading }));
+        box.appendChild(el('p', { 'class': 'hc-email-intro', text: f.intro }));
 
         var form = el('form', { novalidate: true });
         var name = el('input', { type: 'text', id: 'hc-name', name: 'name', autocomplete: 'given-name', required: true, maxlength: '80' });
