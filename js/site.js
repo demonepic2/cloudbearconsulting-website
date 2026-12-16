@@ -85,6 +85,7 @@
     Array.prototype.forEach.call(doc.querySelectorAll('form[data-bear-notes]'), function (form) {
         var name = form.querySelector('[name="name"]');
         var email = form.querySelector('[name="email"]');
+        var source = form.querySelector('[name="how_did_you_find_us"]'); // homepage only
         var trap = form.querySelector('[name="website"]');
         var button = form.querySelector('button[type="submit"]');
         var message = form.querySelector('.bn-message');
@@ -115,7 +116,12 @@
             message.hidden = true;
             button.disabled = true;
             button.textContent = 'Sending…';
-            subscribe('bearNotes', { name: nameValue, email: emailValue }).then(done, function () {
+            // post() leaves out blank fields, so an unanswered question sends nothing.
+            subscribe('bearNotes', {
+                name: nameValue,
+                email: emailValue,
+                how_did_you_find_us: source ? source.value : ''
+            }).then(done, function () {
                 button.disabled = false;
                 button.textContent = label;
                 show('That didn’t go through. Try again, or email enquiries@cloudbearconsulting.com.');

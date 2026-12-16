@@ -1948,12 +1948,23 @@
                         <label for="bn-email">Email</label>
                         <input type="email" id="bn-email" name="email" autocomplete="email" maxlength="254" required>
                     </div>
+                    <div class="bn-field bn-field-wide">
+                        <label for="bn-source">How did you find us? (optional)</label>
+                        <select id="bn-source" name="how_did_you_find_us">
+                            <option value=""></option>
+                            <option value="LinkedIn">LinkedIn</option>
+                            <option value="Google search">Google search</option>
+                            <option value="A friend or colleague">A friend or colleague</option>
+                            <option value="An event or talk">An event or talk</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
                     <div class="bn-trap" aria-hidden="true">
                         <label for="bn-website">Leave this empty</label>
                         <input type="text" id="bn-website" name="website" tabindex="-1" autocomplete="off">
                     </div>
                     <button type="submit" class="btn btn-primary">Send me Bear Notes</button>
-                    <p class="bn-small">By signing up you agree to get Bear Notes from Cloud Bear Consulting. See the <a href="privacy.html">privacy policy</a>.</p>
+                    <p class="bn-small">By signing up you agree to get Bear Notes, a weekly email from Glynn Harwood at Cloud Bear Consulting, Canmore, AB (enquiries@cloudbearconsulting.com). You can unsubscribe at any time. See the <a href="privacy.html">privacy policy</a>.</p>
                     <p class="bn-message" role="alert" hidden></p>
                 </form>
             </div>
