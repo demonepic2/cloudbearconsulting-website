@@ -33,8 +33,8 @@ body.hc-active .hc-landing {
     padding: 40px;
 }
 
-/* The landing hero holds the page's h1. While the check is running that hero is
-   hidden, so this one takes over for screen readers. */
+/* The landing hero holds the page's only h1. While the check is running that hero
+   is hidden, so this h2 names the check for screen readers. */
 .hc-active-title {
     display: none;
 }

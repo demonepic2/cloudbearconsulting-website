@@ -61,6 +61,9 @@
         check('First three fixes: weighted loss, then area, then question order',
             'A1, A3, B3',
             App.score(answersWith(2, { C1: 0, B3: 0, A3: 0, A1: 0, F1: 0 })).fixes.map(function (f) { return f.id; }).join(', '));
+        check('Fix first matches the first fix, even when another area lost more points',
+            'Accounts and admin | Second sign-in step',
+            (function (r) { return r.fixFirst + ' | ' + r.fixes[0].title; })(App.score(answersWith(2, { A1: 0, C1: 0, C2: 1, C3: 0 }))));
         check('All Yes has no fixes', 0, App.score(answersWith(2)).fixes.length);
         check('Not sure count', 7, App.score(answersWith(2, { A1: 1, A2: 1, A3: 1, B1: 1, B2: 1, B3: 1, C1: 1 })).notSure);
 

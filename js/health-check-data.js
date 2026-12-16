@@ -9,7 +9,7 @@
     var DATA = {
         version: 1,
 
-        bookingUrl: 'https://outlook.office.com/book/FreeConsultations@cloudbearconsulting.com/?ismsaljsauthenabled',
+        bookingUrl: 'https://outlook.office.com/book/FreeConsultations@cloudbearconsulting.com/',
         contactEmail: 'enquiries@cloudbearconsulting.com',
         pageUrl: 'https://www.cloudbearconsulting.com/m365-health-check.html',
 

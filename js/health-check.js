@@ -28,7 +28,7 @@
     // answers: 18 numbers, each 2 (Yes), 1 (Not sure) or 0 (No), in question order.
     function score(answers) {
         var areas = DATA.areas.map(function (area, i) {
-            return { index: i, name: area.name, score: 0, lost: 0, starNo: false, band: null };
+            return { index: i, name: area.name, score: 0, starNo: false, band: null };
         });
         var weighted = 0;
         var starNos = 0;
@@ -40,7 +40,6 @@
             var lost = (2 - points) * item.q.weight;
             var area = areas[item.areaIndex];
             area.score += points;
-            area.lost += lost;
             weighted += points * item.q.weight;
             if (points === 1) { notSure += 1; }
             if (points === 0 && item.q.star) { area.starNo = true; starNos += 1; }
@@ -60,17 +59,14 @@
         if (starNos >= 2) { band = 'attention'; }
         else if (starNos === 1 && band === 'good') { band = 'gaps'; capped = true; }
 
-        // Fix-first area: most weighted points lost; ties go to the earlier area.
-        var fixFirst = null;
-        areas.forEach(function (area) {
-            if (area.lost > 0 && (fixFirst === null || area.lost > fixFirst.lost)) { fixFirst = area; }
-        });
-
         // First three fixes: weighted points lost, then area order, then question order.
         gaps.sort(function (a, b) { return (b.lost - a.lost) || (a.item.index - b.item.index); });
         var fixes = gaps.slice(0, 3).map(function (gap) {
             return { id: gap.item.q.id, title: gap.item.q.title, fix: gap.item.q.fix };
         });
+
+        // Fix-first area: the area of the first fix, so it always matches the list.
+        var fixFirst = gaps.length ? areas[gaps[0].item.areaIndex] : null;
 
         return {
             overall: overall,
@@ -544,7 +540,7 @@
         // 1 to 3: headline, score line, band paragraph.
         var h = heading(band.headline);
         wrap.appendChild(h);
-        var scoreLine = 'Overall score: ' + result.overall + ' out of 100.' + (result.fixFirst ? ' Fix first: ' + result.fixFirst + '.' : '');
+        var scoreLine = 'Overall score: ' + result.overall + ' out of 100.' + (result.fixes.length ? ' Fix first: ' + result.fixes[0].title + '.' : '');
         wrap.appendChild(el('p', { 'class': 'hc-score-line', text: scoreLine }));
         wrap.appendChild(el('p', { 'class': 'hc-band-text', text: band.paragraph }));
         if (result.notSure >= 6) {
