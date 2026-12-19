@@ -242,6 +242,11 @@ summary:focus-visible,
     color: var(--primary);
 }
 
+/* Keep each footer link whole, so a narrow screen breaks the line between links, not inside one. */
+.footer-line a {
+    white-space: nowrap;
+}
+
 .footer-bottom {
     margin-top: 32px;
     padding-top: 24px;
