@@ -62,7 +62,7 @@
                     {
                         id: 'A1', star: true, weight: 3,
                         title: 'Second sign-in step',
-                        question: 'Does everyone sign in with a second step, like an app prompt or a code, not just a password?',
+                        question: 'Has anyone checked that everyone is asked for a second step when they sign in, like an app prompt or a code, not just a password?',
                         help: 'This is multi-factor authentication. Microsoft switches it on for newer Microsoft 365 for business accounts through a setting called security defaults, but older or customized setups often have it off or have exceptions.',
                         fix: 'Turn on security defaults, or on Business Premium a Conditional Access policy that requires it for everyone, and check every person has registered.'
                     },
@@ -71,13 +71,13 @@
                         title: 'Few, separate admins',
                         question: 'Do only a few named people (two to four) have full admin rights, each using a separate account for admin work only?',
                         help: 'Full admins (Global Administrators) can change anything. Microsoft recommends fewer than five, and admin accounts kept apart from the account used for everyday email.',
-                        fix: 'List who has the Global Administrator role, remove anyone who doesn’t need it, and give each admin a separate admin-only account.'
+                        fix: 'List who has the Global Administrator role, remove anyone who doesn’t need it, and give each admin a separate admin-only account. Admin-only accounts often have no mailbox, so make sure Microsoft’s security alerts reach an inbox someone reads.'
                     },
                     {
                         id: 'A3', star: false, weight: 2,
-                        title: 'Foreign sign-in alerts',
-                        question: 'Would someone be alerted if a staff password were used from another country tonight?',
-                        help: 'Stolen passwords are often tried from overseas. Some plans can block or flag sign-ins from places you don’t work, but it has to be set up.',
+                        title: 'Security alerts',
+                        question: 'If Microsoft spotted a stolen staff password tonight, would a named person in your office get the alert?',
+                        help: 'Microsoft emails most security alerts to your admin accounts. If nobody reads those inboxes, nobody is alerted. Some plans can also block sign-ins from places you don’t work, but it has to be set up.',
                         fix: 'On Business Premium, block sign-ins from countries you don’t work in, and send security alerts to someone who reads them.'
                     }
                 ]
@@ -147,7 +147,7 @@
                     {
                         id: 'D2', star: true, weight: 3,
                         title: 'Remote wipe',
-                        question: 'Could you remove company data from a lost phone or laptop today?',
+                        question: 'Is every company laptop and phone set up in advance so you could remove company data from it today if it went missing?',
                         help: 'If a device goes missing, you want to wipe company data from it without waiting for it to turn up.',
                         fix: 'Enrol company laptops in Intune (included in Business Premium) and protect work apps on phones, so you can wipe company data remotely.'
                     },
