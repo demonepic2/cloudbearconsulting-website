@@ -243,8 +243,8 @@
         text: {
             allClear: 'Nothing urgent. Keep an eye on new admins, sharing links and leavers.',
             notSureNote: 'You answered Not sure to [n] questions. That’s common, and finding out is a good first step.',
-            talkItThrough: 'Want a second opinion? Book a free 20-minute call. Bring these results and I’ll tell you honestly what I’d do first, even if it isn’t hiring me.',
-            bookButton: 'Book a free 20-minute call',
+            talkItThrough: 'Want a second opinion? Book a free 20-minute next-step call. Bring these results and I’ll tell you honestly what I’d do first, even if it isn’t hiring me.',
+            bookButton: 'Yes, help me pick my next step',
             // Price line by staff count (P1 option index).
             priceLines: [
                 'If you’d like me to look properly, the Microsoft 365 Review is $2,500 for up to 25 users, refunded if it isn’t worth it.',
@@ -255,7 +255,7 @@
             ],
             shareNote: 'The link holds your answers, not your name, so you can send it to your owner or manager.',
             smallPrint: 'This check is based on your answers, not a scan of your systems. It points to areas worth checking; it can’t confirm how your Microsoft 365 is actually set up.',
-            exitNoM365: 'This check is built for Microsoft 365, so it won’t tell you much yet. If you’re thinking of moving to Microsoft 365, book a free 20-minute call and I’ll tell you what to set up from day one.',
+            exitNoM365: 'This check is built for Microsoft 365, so it won’t tell you much yet. If you’re thinking of moving to Microsoft 365, book a free 20-minute next-step call and I’ll tell you what to set up from day one.',
             badLink: 'This results link doesn’t look right',
             form: {
                 heading: 'Get your results and the checklist by email',

@@ -511,7 +511,7 @@
 
     function renderBadLink() {
         var h = heading(DATA.text.badLink);
-        var start = el('button', { type: 'button', 'class': 'btn btn-primary', text: 'Start the Health Check' });
+        var start = el('button', { type: 'button', 'class': 'btn btn-primary', text: 'Yes, show me what to fix first' });
         start.addEventListener('click', function () { startCheck(); });
         screenEl.appendChild(h);
         screenEl.appendChild(el('div', { 'class': 'hc-nav hc-nav--single' }, [start]));
