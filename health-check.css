@@ -610,6 +610,16 @@ body.hc-active .hc-active-title {
     .hc-cards {
         grid-template-columns: 1fr;
     }
+
+    /* A row with a long button: stack the two buttons so each label fits on one line. */
+    .hc-nav--stack {
+        flex-direction: column;
+    }
+
+    .hc-nav.hc-nav--stack .btn {
+        flex: 0 0 auto;
+        width: 100%;
+    }
 }
 
 @media (max-width: 480px) {

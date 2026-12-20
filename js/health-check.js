@@ -505,7 +505,7 @@
         var back = el('button', { type: 'button', 'class': 'btn hc-btn-quiet', text: 'Back' });
         back.addEventListener('click', goBack);
         screenEl.appendChild(message);
-        screenEl.appendChild(el('div', { 'class': 'hc-nav' }, [back, bookLink('exit', 'btn btn-primary')]));
+        screenEl.appendChild(el('div', { 'class': 'hc-nav hc-nav--stack' }, [back, bookLink('exit', 'btn btn-primary')]));
         return message;
     }
 

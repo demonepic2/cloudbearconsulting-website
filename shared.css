@@ -67,6 +67,9 @@ h1, h2, h3, h4 {
     border: none;
     cursor: pointer;
     transition: all 0.3s var(--transition-smooth);
+    /* If a label ever needs two lines, centre it and split it evenly. */
+    text-align: center;
+    text-wrap: balance;
 }
 
 .btn-primary {
@@ -690,9 +693,10 @@ summary:focus-visible,
         padding: 0 16px;
     }
 
+    /* Full-width on a phone, so side padding only costs room: keep it small and the labels fit on one line. */
     .btn {
         width: 100%;
-        padding: 16px 32px;
+        padding: 16px 12px;
     }
 
     .header-nav {
