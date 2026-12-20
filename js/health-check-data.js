@@ -259,7 +259,7 @@
             badLink: 'This results link doesn’t look right',
             form: {
                 heading: 'Get your results and the checklist by email',
-                intro: 'I’ll send these results and the printable Health Check checklist to your inbox, plus a few short follow-up emails about them. Your results stay on this page either way.',
+                intro: 'I’ll send these results and the printable checklist to your inbox, plus a few short follow-up emails about them. Your results stay on this page either way.',
                 bearNotes: 'Also send me Bear Notes: one Microsoft 365 fix a week, Friday mornings. Unsubscribe any time.',
                 button: 'Email me my results and the checklist',
                 notice: 'I’ll use these details to send your results and a few short follow-up emails about them over the next two weeks. Unsubscribe any time.',
